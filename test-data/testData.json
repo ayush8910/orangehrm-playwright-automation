@@ -1,0 +1,34 @@
+{
+  "admin": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "employee": {
+    "firstName": "Auto",
+    "lastName": "Tester",
+    "updatedFirstName": "AutoEdit",
+    "updatedLastName": "TesterEdit"
+  },
+  "user": {
+    "newUser": {
+      "userName": "auto.user1",
+      "password": "Password@123",
+      "employeeName": "Auto Tester"
+    }
+  },
+  "leave": {
+    "employee": "Auto Tester",
+    "from": "2025-12-01",
+    "to": "2025-12-02",
+    "type": "CAN - Personal"
+  },
+  "search": {
+    "directoryName": "Paul"
+  },
+  "vacancy": {
+    "jobTitle": "Automation Tester",
+    "vacancyName": "Automation Tester - 1",
+    "hiringManager": "Paul Smith",
+    "numPositions": "1"
+  }
+}
